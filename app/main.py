@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.predictor import generate_farecast
+from app.predictor import generate_forecast
 from app.schemas import PredictRequest, PredictResponse
 
 app = FastAPI(

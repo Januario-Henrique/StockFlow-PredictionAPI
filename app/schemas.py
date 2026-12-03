@@ -13,7 +13,7 @@ class PredictRequest(BaseModel):
     unit_price: Optional[float] = Field(default=None, ge=0.0)
     history: List[HistoryPoint] = Field(default_factory=list)
 
-class DailyForecast(BaseModel):
+class DailyForecastPoint(BaseModel):
     date: date
     predicted_quantity: int = Field(..., ge=0)
     predicted_revenue: float = Field(..., ge=0.0)
